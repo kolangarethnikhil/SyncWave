@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#b92902",
+                    "on-surface": "#ffffff",
+                    "outline": "#757575",
+                    "error-dim": "#d53d18",
+                    "surface-container-highest": "#262626",
+                    "primary-fixed-dim": "#eec200",
+                    "inverse-on-surface": "#555555",
+                    "on-tertiary-fixed": "#515050",
+                    "surface-container-low": "#131313",
+                    "tertiary": "#fcf9f8",
+                    "primary": "#ffdd73",
+                    "on-secondary-fixed-variant": "#5a5c5c",
+                    "on-secondary-container": "#d0d0d0",
+                    "on-tertiary-fixed-variant": "#6e6d6d",
+                    "on-primary-fixed-variant": "#645000",
+                    "on-surface-variant": "#ababab",
+                    "primary-container": "#fbcd16",
+                    "surface-container-lowest": "#000000",
+                    "surface-container-high": "#1f1f1f",
+                    "surface-container": "#191919",
+                    "inverse-surface": "#f9f9f9",
+                    "outline-variant": "#484848",
+                    "error": "#ff7351",
+                    "surface-dim": "#0e0e0e",
+                    "on-primary-fixed": "#433500",
+                    "on-tertiary-container": "#575656",
+                    "tertiary-dim": "#edeaea",
+                    "surface-variant": "#262626",
+                    "secondary-fixed": "#e2e2e2",
+                    "tertiary-fixed": "#ffffff",
+                    "on-error-container": "#ffd2c8",
+                    "secondary-container": "#454747",
+                    "secondary-fixed-dim": "#d4d4d4",
+                    "background": "#0e0e0e",
+                    "on-secondary": "#505252",
+                    "on-background": "#ffffff",
+                    "tertiary-fixed-dim": "#f3f0ef",
+                    "on-primary": "#624e00",
+                    "on-secondary-fixed": "#3e4040",
+                    "inverse-primary": "#735c00",
+                    "on-primary-container": "#574500",
+                    "surface-tint": "#ffdd73",
+                    "surface": "#0e0e0e",
+                    "tertiary-container": "#edeaea",
+                    "primary-dim": "#eec200",
+                    "secondary": "#e2e2e2",
+                    "surface-bright": "#2c2c2c",
+                    "primary-fixed": "#fed01b",
+                    "secondary-dim": "#d4d4d4",
+                    "on-error": "#450900",
+                    "on-tertiary": "#605f5f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ffdd73] cursor-pointer">menu</span>
+<h1 class="text-2xl font-black italic tracking-tighter text-[#ffdd73] uppercase Inter">SyncWave</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant/30">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="portrait of a young man with stylish haircut in urban low lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAliY4vrgc5eTIG3IFnzw8LDX_l2WjjkZ1wl4iptq21IND8-8TWReoh1cAT6SKyyt2r2ucDHzXm4SIfTphshGjxcLYrhei0ywwLsMe4pTvbQBN7fqAHAzmQ8pBpKKiECBlEhiTIoFRc2jEUlMW1ziZlsJj2c04UDGBcscS2d-YWlAXVY750qEoiLcI-Ry0C4OayHkzvhddh4G7IKIyCHtc_T4BLAPAnppBrmDp9DSjQMbJfH7w63nvL064y4t-aWYh2wyjaXHB64a0"/>
+</div>
+</div>
+</header>
+<main class="pt-20 pb-32 px-6 min-h-screen">
+<!-- Hero Section: Active Channel Info -->
+<section class="mt-8 mb-12">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<span class="px-3 py-1 bg-primary text-on-primary-container text-[10px] font-black uppercase tracking-widest rounded-full">Live Now</span>
+<span class="text-on-surface-variant font-label text-sm uppercase tracking-widest">Techno Bunker // Room 04</span>
+</div>
+<h2 class="text-5xl font-extrabold tracking-tighter text-on-surface leading-[0.9] mt-2">
+                    NEON <br/> <span class="text-primary italic">NOIR</span> SESSIONS
+                </h2>
+<div class="mt-6 flex items-baseline gap-2">
+<span class="text-4xl font-black text-primary">247</span>
+<span class="text-on-surface-variant font-label uppercase tracking-widest text-xs">listening now</span>
+<div class="flex ml-4 -space-x-2">
+<img class="w-6 h-6 rounded-full border-2 border-background object-cover" data-alt="close up headshot of person laughing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgMdqyad4Z0Ci_cw5XLeesj0jo7K6fEWwLzc3JWXLXHa9pUFV-5IwbMcgjR9gfPsm_nnJ9Nh8tWX_oKV3fAsr2m-oykRctSKZFhtYq1nxr2ktGgjj2tJWgdSqPyzVRhSyGRtemsrcweaEQHX1ToOFD6o4jnaGvR9GjvFx3WwWK2YTbBplvY41O9vzCUWUGAC4WYzhzh1F7ssVi-M5YwWOzyZP11XGWq0Qd9d4yeoPlgPnfitzYDSBI9b5Dccju_ZoJLAgzKbmm0Z0"/>
+<img class="w-6 h-6 rounded-full border-2 border-background object-cover" data-alt="smiling woman with glowing skin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTmttz5jvgVU7_2MP1FVdCcyIJ2WB-9kMoFqIkKPPj_0rRp2GM07BEHqdW_bEwuYy1idDpZkjcc1237KWsxhnUk-ZvSTs_Klgw3QKrHdnj5i0IW3hBKUCYmXAFhrt40ZF1CLnRxSjpERVzxwbEzQL-b_iA4HnVjKke1t6MDieECtY8OU0BncMXY9X6FpAj-s8K09Aj5ca9aKjDt9amn4qgavCLuVDRwqTN7C4Ow7NspGvKP5y2M1tYp_vlwuzLSpfDwBml_cHBL_I"/>
+<img class="w-6 h-6 rounded-full border-2 border-background object-cover" data-alt="confident man looking at camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADAOXc3T06u_6QhJEQ6O_UPC_HGODo3qG3Sx_Dc1EkJi3nffWaGGsfX3JesPExFUHDnEEw_Cyhpf014AR43DvkvHKt6efOW0EXnYp492UlVdoEVj9o0v3rorlpDBJcSshNzhva8pL3-MlCeJU4IESUdj29Qtts4vl0GoK8uxYcaxW-NZq_FTz7yvko8ASEfItg3c15PTrI47dxN7Q886KyT4H39sSl6a6NeScSkMQMGnYJ6YUeup7emZJ_8la9wy67lFszptv-8NA"/>
+<div class="w-6 h-6 rounded-full bg-surface-container-highest border-2 border-background flex items-center justify-center text-[8px] font-bold">+244</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Cinematic Equalizer Section -->
+<section class="relative h-64 w-full flex items-end justify-between gap-1 mb-16 px-4">
+<!-- Simulated Equalizer Bars -->
+<div class="w-full bg-primary/20 h-48 rounded-t-xl overflow-hidden relative group">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-50"></div>
+<div class="flex items-end justify-around h-full w-full px-4 pb-4 gap-1">
+<div class="w-2 bg-primary rounded-full" style="height: 40%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 70%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 55%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 90%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 30%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 65%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 80%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 45%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 100%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 60%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 85%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 35%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 75%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 50%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 95%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 20%"></div>
+<div class="w-2 bg-primary rounded-full" style="height: 65%"></div>
+</div>
+<!-- Interactive Overlay -->
+<div class="absolute inset-0 flex items-center justify-center">
+<button class="w-16 h-16 rounded-full bg-primary flex items-center justify-center shadow-[0_0_32px_rgba(252,205,22,0.4)] hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-on-primary-container text-4xl" style="font-variation-settings: 'FILL' 1;">pause</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Bento Grid Stats & Controls -->
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-1 bg-surface-container-low p-6 rounded-[1.5rem] flex flex-col justify-between aspect-square">
+<span class="material-symbols-outlined text-primary text-3xl">sensors</span>
+<div>
+<h4 class="text-on-surface-variant text-[10px] uppercase tracking-widest font-bold">Bitrate</h4>
+<p class="text-2xl font-black text-on-surface">320kbps</p>
+</div>
+</div>
+<div class="col-span-1 bg-primary p-6 rounded-[1.5rem] flex flex-col justify-between aspect-square">
+<span class="material-symbols-outlined text-on-primary-container text-3xl">share</span>
+<p class="text-on-primary-container font-black uppercase text-sm leading-tight">Invite your squad to the wave</p>
+</div>
+<div class="col-span-2 bg-surface-container-high p-6 rounded-[1.5rem]">
+<div class="flex justify-between items-center">
+<div class="flex flex-col">
+<h4 class="text-on-surface-variant text-[10px] uppercase tracking-widest font-bold">Current Track</h4>
+<p class="text-lg font-bold text-on-surface">Hyperreal Vision</p>
+<p class="text-primary text-sm font-medium">Digital Anthrax</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">queue_music</span>
+</div>
+</div>
+</div>
+<!-- Live Listener Feed -->
+<section class="mt-12">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-xs font-black uppercase tracking-[0.2em] text-on-surface-variant">Live Reactions</h3>
+<div class="flex gap-1">
+<div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-on-surface-variant/20"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-on-surface-variant/20"></div>
+</div>
+</div>
+<div class="space-y-4">
+<!-- Feed Item 1 -->
+<div class="flex items-center gap-4 bg-surface-container-low/50 p-3 rounded-xl">
+<img class="w-10 h-10 rounded-full object-cover grayscale" data-alt="portrait of a man with minimalist style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEmOruiQt1KJqZK_0ohETTjYOUgk3ZdUzjuXYmToT8gyLY18Stbukdy1yt5BlMVinVUnSxAVuSDKwNa2gn1NMcL46yRtYmVnqI7Cl2bITxnI8L9QCJCXe-99NpjTZ1c_tNOfCbk85mqAc-1t0S7Qy6XV0LW3gUm5ULdOcVBp-ZMXKD7SvfXzHVVHVfteEVAktIKqW1IDNzniKXTC8OQUfx6alxrV5EoHtOS4r8EiknwFocZB43eTicwzYBUnZHKPAbLoPZbuWM68U"/>
+<div class="flex-1">
+<p class="text-sm font-bold text-on-surface">Alex M. <span class="text-on-surface-variant font-normal ml-2">This drop is insane ⚡️</span></p>
+</div>
+<span class="material-symbols-outlined text-primary text-lg">favorite</span>
+</div>
+<!-- Feed Item 2 -->
+<div class="flex items-center gap-4 p-3 rounded-xl">
+<img class="w-10 h-10 rounded-full object-cover grayscale" data-alt="editorial portrait of a woman with short hair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm63OqRgAUYO_8ZkrhA5DSs97TyOVTufJg3UthirB2ywHqIMogg-guXX1E-3woVT1zvP01t__M_3c-gnGusIBafhA7FpiYjNlyOz4gPAbZS0ruuq0LBuwAtgqnh-dHAnWNT-l19xO4StUKlcNDcXb40rlWPb1UkkOMXUgMJB-nUcoKUuw4HvR8OPRzJRPV07jgmvXyEk75Pl2sZSt38vz7L4YHmKd8aGBYavfF_KuWEfseiP8uJP6ma5v_TRiCO-1yJ9MElcd3p6g"/>
+<div class="flex-1">
+<p class="text-sm font-bold text-on-surface">Sarah K. <span class="text-on-surface-variant font-normal ml-2">Vibes are immaculate...</span></p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant/40 text-lg">favorite</span>
+</div>
+<!-- Feed Item 3 -->
+<div class="flex items-center gap-4 p-3 rounded-xl">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-black text-xs">JD</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-on-surface">Justin D. <span class="text-on-surface-variant font-normal ml-2">Who else is from Tokyo? 🇯🇵</span></p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-[1.5rem] bg-[#0e0e0e]/60 backdrop-blur-xl shadow-[0_-8px_32px_rgba(252,205,22,0.08)]">
+<!-- Tonal Transition Gradient -->
+<div class="absolute inset-x-0 bottom-0 h-full bg-gradient-to-t from-black to-transparent pointer-events-none -z-10"></div>
+<div class="flex justify-around items-center px-4 pt-3 pb-6">
+<div class="flex flex-col items-center justify-center text-[#ababab] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="font-bold text-[10px] uppercase tracking-widest Inter mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ababab] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-2xl">sensors</span>
+<span class="font-bold text-[10px] uppercase tracking-widest Inter mt-1">Host</span>
+</div>
+<!-- Active State: Disco (Current Screen Context) -->
+<div class="flex flex-col items-center justify-center text-[#ffdd73] scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">subscriptions</span>
+<span class="font-bold text-[10px] uppercase tracking-widest Inter mt-1">Disco</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ababab] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-2xl">group_add</span>
+<span class="font-bold text-[10px] uppercase tracking-widest Inter mt-1">Join</span>
+</div>
+</div>
+</nav>
+<!-- Floating Action Button (FAB) - Suppressed per rules for Details/Focused screen -->
+</body></html>

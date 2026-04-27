@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SyncWave - Now Playing</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#b92902",
+                    "on-surface": "#ffffff",
+                    "outline": "#757575",
+                    "error-dim": "#d53d18",
+                    "surface-container-highest": "#262626",
+                    "primary-fixed-dim": "#eec200",
+                    "inverse-on-surface": "#555555",
+                    "on-tertiary-fixed": "#515050",
+                    "surface-container-low": "#131313",
+                    "tertiary": "#fcf9f8",
+                    "primary": "#ffdd73",
+                    "on-secondary-fixed-variant": "#5a5c5c",
+                    "on-secondary-container": "#d0d0d0",
+                    "on-tertiary-fixed-variant": "#6e6d6d",
+                    "on-primary-fixed-variant": "#645000",
+                    "on-surface-variant": "#ababab",
+                    "primary-container": "#fbcd16",
+                    "surface-container-lowest": "#000000",
+                    "surface-container-high": "#1f1f1f",
+                    "surface-container": "#191919",
+                    "inverse-surface": "#f9f9f9",
+                    "outline-variant": "#484848",
+                    "error": "#ff7351",
+                    "surface-dim": "#0e0e0e",
+                    "on-primary-fixed": "#433500",
+                    "on-tertiary-container": "#575656",
+                    "tertiary-dim": "#edeaea",
+                    "surface-variant": "#262626",
+                    "secondary-fixed": "#e2e2e2",
+                    "tertiary-fixed": "#ffffff",
+                    "on-error-container": "#ffd2c8",
+                    "secondary-container": "#454747",
+                    "secondary-fixed-dim": "#d4d4d4",
+                    "background": "#0e0e0e",
+                    "on-secondary": "#505252",
+                    "on-background": "#ffffff",
+                    "tertiary-fixed-dim": "#f3f0ef",
+                    "on-primary": "#624e00",
+                    "on-secondary-fixed": "#3e4040",
+                    "inverse-primary": "#735c00",
+                    "on-primary-container": "#574500",
+                    "surface-tint": "#ffdd73",
+                    "surface": "#0e0e0e",
+                    "tertiary-container": "#edeaea",
+                    "primary-dim": "#eec200",
+                    "secondary": "#e2e2e2",
+                    "surface-bright": "#2c2c2c",
+                    "primary-fixed": "#fed01b",
+                    "secondary-dim": "#d4d4d4",
+                    "on-error": "#450900",
+                    "on-tertiary": "#605f5f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .waveform-bar {
+            width: 4px;
+            background: #ffdd73;
+            border-radius: 4px;
+            box-shadow: 0 0 15px rgba(255, 221, 115, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ffdd73]">menu</span>
+<h1 class="text-2xl font-black italic tracking-tighter text-[#ffdd73] Inter uppercase">SyncWave</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-high border border-outline-variant/20 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up portrait of a young man with a neutral expression and soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5ziOHYg93UGIF0_kA7Hu1gkYOKw42GVdxjUoWR5RtMbN0P-dAAt0bjQA6J72JHYQkY3raSsstkc1-1CF7Sm5UAigWBj0_o5D2QK0KVpL-W9r-uDUT1REST7jsCbl79h0_97eek6WQsgW5axrjgAW5qYYGcReUURBtXWjOyqlhxuoTQvxukvK3BLXaDqGarJWsAkT3fNTFK4G3O9RQLLQFiNqNhyu4x09vI2TMcKe7L0uCaxuqSVtfl4f6bD3mG1kID0RWjq1mANQ"/>
+</div>
+</div>
+</header>
+<main class="min-h-screen pt-24 pb-32 px-6 flex flex-col items-center max-w-lg mx-auto">
+<!-- Album Art / Immersive Visualizer Area -->
+<div class="relative w-full aspect-square mb-12 flex items-center justify-center">
+<!-- Background Glow -->
+<div class="absolute inset-0 bg-primary/5 blur-[120px] rounded-full"></div>
+<!-- Immersive Central Content -->
+<div class="relative w-full h-full bg-surface-container-low rounded-[2rem] flex flex-col items-center justify-center overflow-hidden border border-white/5 shadow-2xl">
+<!-- Session Identity -->
+<div class="absolute top-8 text-center px-6">
+<p class="text-[10px] uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-1">Current Session</p>
+<h2 class="text-2xl font-extrabold tracking-tighter text-on-surface">The Dark Knight Room</h2>
+</div>
+<!-- Central Waveform (Dynamic Placeholder) -->
+<div class="flex items-center justify-center gap-1.5 h-32 px-12">
+<div class="waveform-bar h-12"></div>
+<div class="waveform-bar h-24"></div>
+<div class="waveform-bar h-16"></div>
+<div class="waveform-bar h-32"></div>
+<div class="waveform-bar h-20"></div>
+<div class="waveform-bar h-28"></div>
+<div class="waveform-bar h-12"></div>
+<div class="waveform-bar h-24"></div>
+<div class="waveform-bar h-32"></div>
+<div class="waveform-bar h-16"></div>
+<div class="waveform-bar h-24"></div>
+<div class="waveform-bar h-14"></div>
+</div>
+<!-- Status Badge -->
+<div class="absolute bottom-8 flex items-center gap-2 bg-primary-container/20 px-4 py-1.5 rounded-full border border-primary/20">
+<span class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(255,221,115,0.8)]"></span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-primary">In Sync</span>
+</div>
+</div>
+</div>
+<!-- Volume Controller Section -->
+<div class="w-full space-y-6">
+<div class="flex justify-between items-end">
+<div>
+<h3 class="text-3xl font-black tracking-tighter uppercase">Loudness</h3>
+<p class="text-on-surface-variant text-sm font-medium">Personal monitoring level</p>
+</div>
+<span class="text-2xl font-black text-primary italic">82%</span>
+</div>
+<!-- Custom Yellow Slider -->
+<div class="relative w-full h-12 bg-surface-container-high rounded-xl flex items-center px-1 overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-[82%] bg-gradient-to-r from-primary/80 to-primary-container rounded-r-lg"></div>
+<div class="relative z-10 w-full flex justify-between px-4 items-center">
+<span class="material-symbols-outlined text-on-primary-container" style="font-variation-settings: 'FILL' 1;">volume_down</span>
+<div class="h-8 w-1 bg-white/20 rounded-full"></div>
+<span class="material-symbols-outlined text-on-surface-variant">volume_up</span>
+</div>
+</div>
+</div>
+<!-- Participants / Bento Grid Section -->
+<div class="w-full mt-12 grid grid-cols-2 gap-4">
+<div class="col-span-2 bg-surface-container-high p-6 rounded-[1.5rem] flex items-center justify-between">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-surface-container-high" data-alt="Portrait of a smiling young woman with bright studio lighting and colorful background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv2_rP0Qtht_hJgXp7FEgFzsPVxfL9o9twktui4a1iyVPhZ7IMCbvjA4rBqpb8PhFQKfIlPHpx9mode8Oa1qwTJCCRt6TONbtjR15htOP2r5J1xE_lElcXps3MYParFhKmTM2A1WB0ITrAD4tcbISAg7n9dKb3eJlrUoeUR_mVRZgiO21Mn21RjBwr9LA3gVNl4DcDS_-xr1LsEx_1745RGU2zm4aM8qCNNtPnpEfTnbJUUr-OxKn4IuXWMOmryJyCpn3-ApfSbuc"/>
+<img class="w-10 h-10 rounded-full border-2 border-surface-container-high" data-alt="Headshot of a man with a short beard and confident look in soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB21U7i1TgwZvetDkn-4UAjInJQblsXDQ4Irl9pyPLdxqx1dqMHemHTgAbNmX8GOlBHUM_PU4LX_QfbP-aJgkZFtilCZLOSxL7Fu0wokZI1T8iNNZh4wXUq8wicsWPcQjVSvazqBnt4bHB-Z2Nb1G6ekFlcH5mklNIOufe0m3B1nU3nomzyAsbA6QJzEKr9L99xvgBgF_RKh6vkTXRU8p-NzWxO680ox6kRl7orYFjIo0xe0HPfMdZfDrBDpMC0K2JeafmjeIADkTs"/>
+<img class="w-10 h-10 rounded-full border-2 border-surface-container-high" data-alt="Smiling person with glasses in a minimalist professional setting with clean light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDF9D1kDO_hpMMslz9ipPF0IopEobsluhnY4sQSeDD7hgBUu7ltq9WJ_OzV8a2LdFd4MZE2MC03uN23FxqHDz8JfQRJz-Hifw464l6x0gQuXHk6tE7raHb9sPsmD_IhIpczSvhCtpRH39CvKqh21-JzKS3xo-HaVl0JQuGXHW5OXJqGWyJzPjfD07VidGNzwZ2pvXLiKAYGF3j6HsMk2AU21goIpbBJAhq6D3WhfAiDZC8furrtLD7cPZ7LT7yIJw5s2OR0Yi8c1-c"/>
+<div class="w-10 h-10 rounded-full border-2 border-surface-container-high bg-primary-container flex items-center justify-center text-[10px] font-bold text-on-primary-container">+12</div>
+</div>
+<button class="bg-white/5 hover:bg-white/10 px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-widest transition-all">Invite</button>
+</div>
+<div class="bg-surface-container-low p-5 rounded-[1.5rem] flex flex-col gap-4 border border-white/5">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">spatial_audio_off</span>
+<div>
+<p class="text-[10px] uppercase font-bold text-on-surface-variant">Mode</p>
+<p class="text-sm font-bold">Immersive Spatial</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-5 rounded-[1.5rem] flex flex-col gap-4 border border-white/5">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">high_quality</span>
+<div>
+<p class="text-[10px] uppercase font-bold text-on-surface-variant">Quality</p>
+<p class="text-sm font-bold">Lossless 24-bit</p>
+</div>
+</div>
+</div>
+<!-- Action Area -->
+<div class="w-full mt-8 flex gap-4">
+<button class="flex-1 bg-gradient-to-br from-primary to-primary-container h-16 rounded-[1.5rem] flex items-center justify-center gap-3 active:scale-95 transition-transform shadow-[0_8px_32px_rgba(252,205,22,0.15)]">
+<span class="material-symbols-outlined text-on-primary-container" style="font-variation-settings: 'FILL' 1;">pause</span>
+<span class="text-on-primary-container font-black uppercase tracking-widest text-sm">Control Session</span>
+</button>
+<button class="w-16 h-16 bg-surface-container-highest rounded-[1.5rem] flex items-center justify-center text-error active:scale-95 transition-transform">
+<span class="material-symbols-outlined">logout</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pt-3 pb-6 bg-[#0e0e0e]/60 backdrop-blur-xl z-50 rounded-t-[1.5rem] shadow-[0_-8px_32px_rgba(252,205,22,0.08)] bg-gradient-to-t from-black to-transparent">
+<div class="flex flex-col items-center justify-center text-[#ababab] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined">home</span>
+<span class="font-bold text-[10px] uppercase tracking-widest Inter mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ababab] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined">sensors</span>
+<span class="font-bold text-[10px] uppercase tracking-widest Inter mt-1">Host</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ffdd73] scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">group_add</span>
+<span class="font-bold text-[10px] uppercase tracking-widest Inter mt-1">Join</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ababab] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined">subscriptions</span>
+<span class="font-bold text-[10px] uppercase tracking-widest Inter mt-1">Disco</span>
+</div>
+</nav>
+</body></html>

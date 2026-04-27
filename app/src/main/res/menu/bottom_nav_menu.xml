@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="HOME" />
+
+    <item
+        android:id="@+id/nav_host"
+        android:icon="@drawable/ic_stop"
+        android:title="HOST" />
+
+    <item
+        android:id="@+id/nav_join"
+        android:icon="@drawable/ic_sync_wave"
+        android:title="JOIN" />
+
+    <item
+        android:id="@+id/nav_disco"
+        android:icon="@drawable/ic_sync_wave"
+        android:title="DISCO" />
+
+</menu>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .wave-animate {
+      mask-image: linear-gradient(to right, transparent, black, transparent);
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-container": "#04b4a2",
+            "background": "#131318",
+            "on-tertiary-fixed": "#23005c",
+            "on-surface-variant": "#c2c6d6",
+            "outline": "#8c909f",
+            "primary-container": "#4d8eff",
+            "surface-container-lowest": "#0e0e13",
+            "surface-container-high": "#2a292f",
+            "inverse-primary": "#005ac2",
+            "on-secondary-container": "#003f38",
+            "secondary": "#4fdbc8",
+            "primary-fixed-dim": "#adc6ff",
+            "on-error": "#690005",
+            "on-error-container": "#ffdad6",
+            "surface-container-low": "#1b1b20",
+            "on-secondary-fixed-variant": "#005048",
+            "on-secondary-fixed": "#00201c",
+            "tertiary-fixed-dim": "#d0bcff",
+            "on-background": "#e4e1e9",
+            "surface": "#131318",
+            "on-primary-fixed-variant": "#004395",
+            "surface-bright": "#39383e",
+            "on-tertiary-container": "#340080",
+            "surface-dim": "#131318",
+            "on-tertiary-fixed-variant": "#5516be",
+            "on-primary-container": "#00285d",
+            "primary": "#adc6ff",
+            "surface-tint": "#adc6ff",
+            "tertiary": "#d0bcff",
+            "on-surface": "#e4e1e9",
+            "inverse-on-surface": "#303036",
+            "on-tertiary": "#3c0091",
+            "outline-variant": "#424754",
+            "tertiary-fixed": "#e9ddff",
+            "on-primary": "#002e6a",
+            "error-container": "#93000a",
+            "inverse-surface": "#e4e1e9",
+            "on-secondary": "#003731",
+            "error": "#ffb4ab",
+            "on-primary-fixed": "#001a42",
+            "primary-fixed": "#d8e2ff",
+            "secondary-fixed": "#71f8e4",
+            "surface-variant": "#35343a",
+            "surface-container-highest": "#35343a",
+            "surface-container": "#1f1f25",
+            "tertiary-container": "#a078ff",
+            "secondary-fixed-dim": "#4fdbc8"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Inter"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30 min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0A0A0F]/80 backdrop-blur-xl flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-blue-500 cursor-pointer hover:opacity-100 transition-opacity">menu</span>
+<h1 class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-500 font-['Inter']">SyncWave</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-[#c2c6d6] opacity-60 hover:opacity-100 transition-opacity font-['Inter'] tracking-tight font-bold text-lg" href="#">Home</a>
+<a class="text-white scale-105 hover:opacity-100 transition-opacity font-['Inter'] tracking-tight font-bold text-lg" href="#">Host</a>
+<a class="text-[#c2c6d6] opacity-60 hover:opacity-100 transition-opacity font-['Inter'] tracking-tight font-bold text-lg" href="#">Join</a>
+<a class="text-[#c2c6d6] opacity-60 hover:opacity-100 transition-opacity font-['Inter'] tracking-tight font-bold text-lg" href="#">Disco</a>
+</nav>
+<span class="material-symbols-outlined text-[#c2c6d6] opacity-60 hover:opacity-100 transition-opacity cursor-pointer">account_circle</span>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto space-y-8">
+<!-- Hero Section / Host Status -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Blue Gradient Host Card -->
+<div class="lg:col-span-7 bg-gradient-to-br from-blue-600/20 to-indigo-600/20 rounded-xl p-8 relative overflow-hidden group shadow-[0_0_40px_rgba(59,130,246,0.15)] ring-1 ring-white/10">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity pointer-events-none">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">settings_input_antenna</span>
+</div>
+<div class="relative z-10 space-y-8">
+<div>
+<span class="text-[0.6875rem] uppercase tracking-[0.2em] font-semibold text-primary mb-2 block">Command Center</span>
+<h2 class="text-4xl md:text-5xl font-black tracking-tight text-on-surface">Broadcasting</h2>
+</div>
+<!-- Restructured Info Boxes -->
+<div class="flex flex-col sm:flex-row gap-4">
+<div class="flex-1 bg-surface-container-lowest p-5 rounded-xl border border-white/5 min-w-0">
+<p class="text-[10px] uppercase tracking-widest text-outline mb-2">Network IP</p>
+<div class="flex items-center">
+<code class="text-lg md:text-xl font-mono text-primary-fixed-dim truncate">192.168.1.42:8080</code>
+</div>
+</div>
+<div class="w-full sm:w-40 bg-surface-container-lowest p-5 rounded-xl border border-white/5 shrink-0">
+<p class="text-[10px] uppercase tracking-widest text-outline mb-2">Session Code</p>
+<code class="text-xl font-mono text-secondary-fixed">SW-4829</code>
+</div>
+</div>
+<div class="flex flex-col xs:flex-row gap-4">
+<button class="bg-gradient-to-r from-blue-500 to-indigo-600 text-white px-8 py-3 rounded-xl font-bold tracking-tight hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] transition-all active:scale-95 whitespace-nowrap">Stop Session</button>
+<button class="bg-surface-container-high text-on-surface px-6 py-3 rounded-xl font-bold tracking-tight hover:bg-surface-container-highest transition-colors whitespace-nowrap">Manage Access</button>
+</div>
+</div>
+</div>
+<!-- Live Source Card -->
+<div class="lg:col-span-5 bg-surface-container-low rounded-xl overflow-hidden shadow-xl ring-1 ring-white/5 flex flex-col">
+<div class="relative h-48 w-full group">
+<img alt="Movie Poster" class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXZEkDW8AkV-UQyNMCSdRFAkHtm-Xc6F-_mUdlrbFWX8Ux1n9lIhuLxPMQIJpofevX4374xX0JdpTcqNsXPZ4eKaPiWHP6ickR1sZX6DWVDAOibWzoBz5qcb7hOUuhpClX6unSwHGdZQWQtTGCBNnxq6KHgmBequ5XBPLpsdf782Rk6Sl0pZNmqhOU-PGKShmn0k8elgd7aQ6rDxuu-SkOUjNkYNOaeMAq8NEsxzlMM1SdeaSq4ybqW1Xw9tedPLaSYpLi0PgoiAM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low to-transparent"></div>
+<div class="absolute top-4 right-4 flex items-center gap-2 bg-error/90 text-on-error px-3 py-1 rounded-full text-[10px] font-bold tracking-tighter uppercase">
+<span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+            LIVE
+          </div>
+</div>
+<div class="p-6 flex-1 space-y-6">
+<div>
+<p class="text-[10px] uppercase tracking-widest text-outline mb-1">Now Streaming</p>
+<h3 class="text-2xl font-bold text-on-surface">The Dark Knight (2008)</h3>
+</div>
+<!-- Live Waveform -->
+<div class="flex items-end justify-between h-16 gap-1 px-2 overflow-hidden">
+<div class="w-1 bg-primary h-[40%] rounded-full opacity-30"></div>
+<div class="w-1 bg-primary h-[70%] rounded-full opacity-50"></div>
+<div class="w-1 bg-primary h-[50%] rounded-full opacity-70"></div>
+<div class="w-1 bg-primary h-[90%] rounded-full"></div>
+<div class="w-1 bg-primary h-[100%] rounded-full"></div>
+<div class="w-1 bg-primary h-[60%] rounded-full"></div>
+<div class="w-1 bg-primary h-[80%] rounded-full"></div>
+<div class="w-1 bg-primary h-[40%] rounded-full opacity-70"></div>
+<div class="w-1 bg-primary h-[70%] rounded-full opacity-50"></div>
+<div class="w-1 bg-primary h-[90%] rounded-full"></div>
+<div class="w-1 bg-primary h-[50%] rounded-full opacity-60"></div>
+<div class="w-1 bg-primary h-[30%] rounded-full opacity-40"></div>
+<div class="w-1 bg-primary h-[60%] rounded-full"></div>
+<div class="w-1 bg-primary h-[80%] rounded-full"></div>
+<div class="w-1 bg-primary h-[100%] rounded-full"></div>
+<div class="w-1 bg-primary h-[40%] rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Listener Management -->
+<section class="space-y-6">
+<div class="flex justify-between items-end">
+<div>
+<h4 class="text-xl font-bold text-on-surface">Active Listeners</h4>
+<p class="text-on-surface-variant text-sm">4 connected devices currently synced</p>
+</div>
+<button class="text-primary text-sm font-bold flex items-center gap-2 hover:underline">
+<span class="material-symbols-outlined text-sm">group_add</span> Invite Others
+        </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Listener Row 1 -->
+<div class="bg-surface-container rounded-xl p-5 flex items-center gap-6 group hover:bg-surface-container-high transition-colors">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">smartphone</span>
+</div>
+<div class="flex-1 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-bold text-on-surface">iPhone 15 Pro</p>
+<p class="text-[10px] text-outline uppercase tracking-wider">User: Alex Johnson</p>
+</div>
+<span class="bg-secondary/10 text-secondary text-[10px] px-2 py-1 rounded font-bold">12ms LATENCY</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-outline text-sm">volume_down</span>
+<div class="flex-1 h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[85%] rounded-full"></div>
+</div>
+<span class="material-symbols-outlined text-outline text-sm">volume_up</span>
+</div>
+</div>
+</div>
+<!-- Listener Row 2 -->
+<div class="bg-surface-container rounded-xl p-5 flex items-center gap-6 group hover:bg-surface-container-high transition-colors">
+<div class="w-12 h-12 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">headphones</span>
+</div>
+<div class="flex-1 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-bold text-on-surface">Sony XM5 Beats</p>
+<p class="text-[10px] text-outline uppercase tracking-wider">User: Sarah M.</p>
+</div>
+<span class="bg-secondary/10 text-secondary text-[10px] px-2 py-1 rounded font-bold">8ms LATENCY</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-outline text-sm">volume_down</span>
+<div class="flex-1 h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[60%] rounded-full"></div>
+</div>
+<span class="material-symbols-outlined text-outline text-sm">volume_up</span>
+</div>
+</div>
+</div>
+<!-- Listener Row 3 -->
+<div class="bg-surface-container rounded-xl p-5 flex items-center gap-6 group hover:bg-surface-container-high transition-colors">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">laptop_mac</span>
+</div>
+<div class="flex-1 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-bold text-on-surface">MacBook Air M2</p>
+<p class="text-[10px] text-outline uppercase tracking-wider">User: Guest Room</p>
+</div>
+<span class="bg-error/10 text-error text-[10px] px-2 py-1 rounded font-bold">45ms LATENCY</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-outline text-sm">volume_down</span>
+<div class="flex-1 h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[40%] rounded-full"></div>
+</div>
+<span class="material-symbols-outlined text-outline text-sm">volume_up</span>
+</div>
+</div>
+</div>
+<!-- Listener Row 4 -->
+<div class="bg-surface-container rounded-xl p-5 flex items-center gap-6 group hover:bg-surface-container-high transition-colors opacity-80">
+<div class="w-12 h-12 rounded-full bg-outline/10 flex items-center justify-center text-outline">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">speaker</span>
+</div>
+<div class="flex-1 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-bold text-on-surface">Living Room TV</p>
+<p class="text-[10px] text-outline uppercase tracking-wider">User: System</p>
+</div>
+<span class="bg-outline/10 text-outline text-[10px] px-2 py-1 rounded font-bold">SYNCING...</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-outline text-sm">volume_down</span>
+<div class="flex-1 h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-outline/30 w-[0%] rounded-full"></div>
+</div>
+<span class="material-symbols-outlined text-outline text-sm">volume_up</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<footer class="md:hidden fixed bottom-0 left-0 w-full bg-[#0A0A0F]/90 backdrop-blur-2xl flex justify-around items-center px-4 pb-6 pt-3 z-50 rounded-t-[20px] shadow-[0_-8px_32px_rgba(59,130,246,0.12)]">
+<div class="flex flex-col items-center justify-center text-[#c2c6d6]/50 hover:text-blue-300 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined mb-1 group-active:scale-90 duration-200">home</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-semibold">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-blue-500/10 text-blue-400 rounded-xl px-3 py-1 cursor-pointer group">
+<span class="material-symbols-outlined mb-1 group-active:scale-90 duration-200" style="font-variation-settings: 'FILL' 1;">settings_input_antenna</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-semibold text-blue-400">Host</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#c2c6d6]/50 hover:text-blue-300 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined mb-1 group-active:scale-90 duration-200">sensors</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-semibold">Join</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#c2c6d6]/50 hover:text-blue-300 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined mb-1 group-active:scale-90 duration-200">graphic_eq</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-semibold">Disco</span>
+</div>
+</footer>
+</body></html>

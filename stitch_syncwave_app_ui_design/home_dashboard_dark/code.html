@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SyncWave - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#04b4a2",
+                        "background": "#131318",
+                        "on-tertiary-fixed": "#23005c",
+                        "on-surface-variant": "#c2c6d6",
+                        "outline": "#8c909f",
+                        "primary-container": "#4d8eff",
+                        "surface-container-lowest": "#0e0e13",
+                        "surface-container-high": "#2a292f",
+                        "inverse-primary": "#005ac2",
+                        "on-secondary-container": "#003f38",
+                        "secondary": "#4fdbc8",
+                        "primary-fixed-dim": "#adc6ff",
+                        "on-error": "#690005",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-low": "#1b1b20",
+                        "on-secondary-fixed-variant": "#005048",
+                        "on-secondary-fixed": "#00201c",
+                        "tertiary-fixed-dim": "#d0bcff",
+                        "on-background": "#e4e1e9",
+                        "surface": "#131318",
+                        "on-primary-fixed-variant": "#004395",
+                        "surface-bright": "#39383e",
+                        "on-tertiary-container": "#340080",
+                        "surface-dim": "#131318",
+                        "on-tertiary-fixed-variant": "#5516be",
+                        "on-primary-container": "#00285d",
+                        "primary": "#adc6ff",
+                        "surface-tint": "#adc6ff",
+                        "tertiary": "#d0bcff",
+                        "on-surface": "#e4e1e9",
+                        "inverse-on-surface": "#303036",
+                        "on-tertiary": "#3c0091",
+                        "outline-variant": "#424754",
+                        "tertiary-fixed": "#e9ddff",
+                        "on-primary": "#002e6a",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e4e1e9",
+                        "on-secondary": "#003731",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed": "#001a42",
+                        "primary-fixed": "#d8e2ff",
+                        "secondary-fixed": "#71f8e4",
+                        "surface-variant": "#35343a",
+                        "surface-container-highest": "#35343a",
+                        "surface-container": "#1f1f25",
+                        "tertiary-container": "#a078ff",
+                        "secondary-fixed-dim": "#4fdbc8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "xxl": "1.25rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #0A0A0F;
+            color: #e4e1e9;
+            font-family: 'Inter', sans-serif;
+        }
+        .mesh-gradient {
+            background: radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.15) 0px, transparent 50%),
+                        radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.1) 0px, transparent 50%),
+                        radial-gradient(at 50% 100%, rgba(20, 184, 166, 0.1) 0px, transparent 50%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0A0A0F]/80 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl hover:opacity-100 transition-opacity">menu</span>
+</div>
+<div class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-500 font-['Inter']">
+            SyncWave
+        </div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-[#c2c6d6] opacity-60 hover:opacity-100 transition-opacity scale-95 active:duration-100 cursor-pointer text-2xl">account_circle</span>
+</div>
+</header>
+<main class="pt-24 pb-12 px-6 max-w-6xl mx-auto mesh-gradient relative">
+<!-- Hero Section -->
+<section class="flex flex-col items-center text-center mt-12 mb-20 relative z-10">
+<div class="relative mb-6">
+<div class="absolute -inset-4 bg-blue-500/20 blur-3xl rounded-full"></div>
+<h1 class="text-6xl md:text-8xl font-black tracking-tighter text-on-surface relative">
+                    SyncWave
+                </h1>
+</div>
+<p class="text-xl md:text-2xl text-on-surface-variant font-light tracking-tight max-w-lg mx-auto leading-relaxed">
+                Watch together. <span class="text-primary font-semibold">Hear privately.</span>
+</p>
+</section>
+<!-- Feature Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Host Card -->
+<div class="group relative bg-surface-container-low rounded-[20px] p-8 overflow-hidden transition-all duration-300 hover:translate-y-[-4px]">
+<div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-500/20 to-transparent blur-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex flex-col h-full">
+<div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#3B82F6] to-[#6366F1] flex items-center justify-center mb-12 shadow-[0_8px_24px_rgba(59,130,246,0.25)]">
+<span class="material-symbols-outlined text-white text-3xl">settings_input_antenna</span>
+</div>
+<h3 class="text-3xl font-bold text-on-surface mb-3 tracking-tight">Host</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">
+                        Stream your device audio to everyone around you in perfect synchronization.
+                    </p>
+<button class="mt-auto w-full py-4 rounded-xl font-bold text-sm tracking-widest uppercase bg-gradient-to-r from-[#3B82F6] to-[#6366F1] text-white shadow-lg shadow-blue-500/10 hover:shadow-blue-500/20 transition-all active:scale-95">
+                        Start Broadcast
+                    </button>
+</div>
+</div>
+<!-- Join Card -->
+<div class="group relative bg-surface-container-low rounded-[20px] p-8 overflow-hidden transition-all duration-300 hover:translate-y-[-4px]">
+<div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-teal-500/20 to-transparent blur-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex flex-col h-full">
+<div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#14B8A6] to-[#06B6D4] flex items-center justify-center mb-12 shadow-[0_8px_24px_rgba(20,184,166,0.25)]">
+<span class="material-symbols-outlined text-white text-3xl">sensors</span>
+</div>
+<h3 class="text-3xl font-bold text-on-surface mb-3 tracking-tight">Join</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">
+                        Find active streams nearby and listen along through your favorite earbuds.
+                    </p>
+<button class="mt-auto w-full py-4 rounded-xl font-bold text-sm tracking-widest uppercase bg-gradient-to-r from-[#14B8A6] to-[#06B6D4] text-white shadow-lg shadow-teal-500/10 hover:shadow-teal-500/20 transition-all active:scale-95">
+                        Scan Nearby
+                    </button>
+</div>
+</div>
+<!-- Disco Card -->
+<div class="group relative bg-surface-container-low rounded-[20px] p-8 overflow-hidden transition-all duration-300 hover:translate-y-[-4px]">
+<div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-purple-500/20 to-transparent blur-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex flex-col h-full">
+<div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#8B5CF6] to-[#EC4899] flex items-center justify-center mb-12 shadow-[0_8px_24px_rgba(139,92,246,0.25)]">
+<span class="material-symbols-outlined text-white text-3xl">graphic_eq</span>
+</div>
+<h3 class="text-3xl font-bold text-on-surface mb-3 tracking-tight">Disco</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">
+                        Multi-channel sync for silent parties. Switch between multiple DJs instantly.
+                    </p>
+<button class="mt-auto w-full py-4 rounded-xl font-bold text-sm tracking-widest uppercase bg-gradient-to-r from-[#8B5CF6] to-[#EC4899] text-white shadow-lg shadow-purple-500/10 hover:shadow-purple-500/20 transition-all active:scale-95">
+                        Explore Rooms
+                    </button>
+</div>
+</div>
+</div>
+<!-- Tagline / Footer Section -->
+<footer class="mt-24 text-center pb-12">
+<div class="inline-block relative">
+<div class="absolute inset-0 bg-primary/5 blur-xl rounded-full"></div>
+<p class="relative text-on-surface text-lg font-medium tracking-tight px-8">
+                    Everyone hears the same thing. <span class="text-on-surface-variant/60 font-normal italic">On their own earbuds.</span>
+</p>
+</div>
+<!-- Secondary Content Stack -->
+<div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-12 text-left items-center bg-surface-container-lowest rounded-[32px] p-10">
+<div>
+<h4 class="text-display-sm font-bold text-on-surface mb-4 tracking-tighter">Zero Latency.</h4>
+<p class="text-on-surface-variant leading-relaxed">
+                        Our proprietary WaveSync protocol ensures sub-10ms delay. Whether you're watching a game at a sports bar or a movie in a quiet terminal, the audio is always perfectly locked to the video.
+                    </p>
+</div>
+<div class="relative aspect-video rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Person wearing high-end headphones" class="object-cover w-full h-full grayscale brightness-75 hover:grayscale-0 transition-all duration-700" data-alt="Close up of a young person wearing premium noise-canceling headphones in a dark moody setting with purple and blue neon highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD952TdtVr0rsKhzsgoaKJ4s9uTtIJTHrrvcfzX8sTtrbKVnAXMFjK9lmZ--JuUeDLsZRD3bVcxOTbeSQKmfH2un93BL427pEw3oQN4Kcanjw7MIRX41YrJbnYnn7xbSTen8te8fPOfSAZrGQbMA9cYRfidpRZ3O82iYSdYVPhMVWRjupP7iXOb5y62ZouztrwKU1G8I7mBgA3xIiSKgGGjZefyp7KF7sYFIS5arNKOCSIJ1WoAawNhi0FUVXLYYYCxag6s8nKH220"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+</div>
+</footer>
+</main>
+<!-- Suppressed BottomNavBar as per transactional/landing focus -->
+</body></html>

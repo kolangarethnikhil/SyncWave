@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SyncWave</string>
+
+    <string name="home_subtitle">One screen hosts. Everyone else joins privately on their own earbuds.</string>
+    <string name="home_footer">Everyone hears the same thing. On their own earbuds.</string>
+
+    <string name="home_headline_line1">Watch together.</string>
+    <string name="home_headline_line2">Hear privately.</string>
+    <string name="now_streaming">Now Streaming</string>
+    <string name="live_session">Live Session</string>
+
+    <string name="host_title_short">Host</string>
+    <string name="join_title_short">Join</string>
+    <string name="disco_title_short">Disco</string>
+
+    <string name="home_host_desc_new">Start a private screening. You control the playhead, they hear the sound in sync.</string>
+    <string name="home_join_desc_new">Enter a room code, scan a QR, or use Nearby to join instantly.</string>
+    <string name="home_silent_desc_new">Broadcast a live social listening room with a more energetic disco-style vibe.</string>
+
+    <string name="host_party">Host a Party</string>
+    <string name="join_party">Join a Party</string>
+    <string name="silent_disco">Silent Disco</string>
+
+    <string name="create_room">Create Room</string>
+    <string name="enter_code">Enter Code</string>
+    <string name="go_live">Go Live</string>
+
+    <string name="start_hosting">Start Hosting</string>
+    <string name="join_now">Join Now</string>
+    <string name="open_silent_disco">Open Silent Disco</string>
+
+    <string name="copy_ip">Copy IP</string>
+    <string name="load_file">Load File</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="enter_ip">Host IP address</string>
+
+    <string name="listener_hint">Use IP, scan the host QR, or discover a nearby host. Both phones should still be on the same Wi‑Fi or hotspot for streaming.</string>
+    <string name="listener_connected">Connected. Waiting for host audio…</string>
+    <string name="listener_disconnected">Disconnected.</string>
+    <string name="connecting_to_host">Connecting to %1$s…</string>
+
+    <string name="host_mode_badge">Now Streaming</string>
+    <string name="host_mode_desc">This room broadcasts synced private audio for movies, videos, podcasts, and live sessions.</string>
+    <string name="host_mode_desc_new">Manage the room, share access fast, and stream synced private audio to everyone listening.</string>
+    <string name="silent_disco_badge">Disco Mode Live</string>
+    <string name="silent_disco_desc">Same engine, more social energy, live reactions, and group vibe.</string>
+
+    <string name="host_status_idle">Waiting for listeners. Start live sharing or play a local file.</string>
+    <string name="host_status_live_capture">Live device audio sharing is active.</string>
+    <string name="host_status_local_file_ready">Local file loaded. Tap Play when ready.</string>
+    <string name="host_status_local_file_live">Streaming local file to connected listeners.</string>
+    <string name="host_ip_prefix">Your IP: %1$s</string>
+    <string name="session_code_value">Session code: %1$s</string>
+
+    <string name="live_device_capture">Live Device Capture</string>
+    <string name="live_device_audio">Session Command</string>
+    <string name="start_live_sharing">Start Live Sharing</string>
+    <string name="stop_live_sharing">Stop Sharing</string>
+    <string name="host_capture_help">After starting live sharing, open a supported app and play audio on the host phone. Some protected apps may not allow capture.</string>
+
+    <string name="local_file_mode">Local File Mode</string>
+    <string name="no_source_selected">No source selected</string>
+    <string name="connected_listeners">Listener Roster</string>
+    <string name="no_listeners_yet">No listeners yet. Ask your friends to join using your IP, QR, or Nearby.</string>
+    <string name="no_listeners_yet_short">0 listeners connected</string>
+
+    <string name="now_playing">Now Playing</string>
+    <string name="volume_default">Personal Volume: 100%%</string>
+    <string name="volume_percent">Personal Volume: %1$d%%</string>
+    <string name="volume">Volume</string>
+
+    <string name="fast_join_tools">Fast Join Tools</string>
+    <string name="show_qr">Show QR</string>
+    <string name="scan_qr">Scan QR</string>
+    <string name="start_nearby_host">Broadcast Nearby</string>
+    <string name="stop_nearby_host">Stop Nearby</string>
+    <string name="start_nearby_discovery">Nearby</string>
+    <string name="stop_nearby_discovery">Stop Nearby</string>
+    <string name="nearby_host_active">Nearby host is active. Nearby phones can discover this session.</string>
+    <string name="nearby_host_inactive">Nearby host is off.</string>
+    <string name="nearby_discovery_active">Searching for nearby SyncWave hosts…</string>
+    <string name="nearby_discovery_inactive">Nearby discovery is off.</string>
+    <string name="nearby_sessions">Nearby Sessions</string>
+    <string name="searching_nearby_sessions">Searching for nearby SyncWave hosts…</string>
+    <string name="tap_to_connect">Tap to connect</string>
+    <string name="connecting_to_nearby">Connecting to nearby host: %1$s…</string>
+    <string name="nearby_session_loaded">Nearby session loaded. Host IP: %1$s</string>
+    <string name="qr_session_loaded">QR session loaded. Host IP: %1$s</string>
+
+    <string name="home_quick_start_title">First time? Start here</string>
+    <string name="home_quick_start_subtitle">SyncWave works best when everyone follows these steps.</string>
+    <string name="home_quick_step_1">Host turns on hotspot</string>
+    <string name="home_quick_step_2">Joiners connect to host hotspot</string>
+    <string name="home_quick_step_3">Joiners scan host QR and wait for audio</string>
+
+    <string name="host_checklist_title">Host checklist</string>
+    <string name="host_checklist_subtitle">Guide your friends with this order.</string>
+    <string name="host_checklist_step_1">Confirm your hotspot/session network is ready</string>
+    <string name="host_checklist_step_2">Share QR or host IP with joiners</string>
+    <string name="host_checklist_step_3">Wait for at least one listener</string>
+    <string name="host_checklist_step_4">Start live sharing</string>
+
+    <string name="join_checklist_title">Join checklist</string>
+    <string name="join_checklist_subtitle">If audio is not playing yet, check each step.</string>
+    <string name="join_checklist_step_1">Connect to host hotspot</string>
+    <string name="join_checklist_step_2">Scan host QR or enter host IP</string>
+    <string name="join_checklist_step_3">Tap Connect and wait for host to start</string>
+    <string name="need_help_hint">Need help? Ask the host to open the Host checklist first.</string>
+    <string name="login_flow_hint">Host: turn on hotspot and share QR. Join: connect to hotspot and scan QR.</string>
+
+    <plurals name="listeners_connected_count">
+        <item quantity="one">%d listener connected</item>
+        <item quantity="other">%d listeners connected</item>
+    </plurals>
+    <string name="nearby_session_preview">SyncWave Party • Nearby</string>
+    <string name="nearby_room_ready">Nearby room ready to join</string>
+    <!-- Audio Router -->
+    <string name="audio_router">Audio Router</string>
+    <string name="current_output">Current Output</string>
+    <string name="route_audio_to">Route Audio To</string>
+    <string name="phone_speaker">Phone Speaker</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="wired_headset">Wired Headset</string>
+    <string name="refresh">Refresh</string>
+    <string name="dual_bluetooth">Dual Bluetooth</string>
+    <string name="how_does_this_work">How does this work?</string>
+    <string name="router_limit_title">Router Limit Reached</string>
+    <string name="router_limit_desc">You can only route audio to one device at a time.</string>
+    <string name="tip">Tip</string>
+    <string name="router_tip">For best results, connect your Bluetooth device before starting a session.</string>
+</resources>
